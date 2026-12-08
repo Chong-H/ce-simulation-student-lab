@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+outputs/*
+!outputs/.gitkeep
+.venv/
+.conda/
+.env
+.env.*
+!.env.example
+*.joblib
+*.pkl
+*.pickle
+~$*
+.DS_Store
+.pytest_cache/
+build/
+dist/

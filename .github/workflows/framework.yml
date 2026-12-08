@@ -1,0 +1,27 @@
+name: Teacher framework checks
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  framework:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+      - name: Install Python dependencies
+        run: python -m pip install -r requirements.txt
+      - name: Compile Python sources
+        run: python -m compileall -q labkit student train.py simulate.py check_environment.py
+      - name: Validate teacher data and framework contracts
+        run: python -m unittest discover -s tests -p test_framework_contracts.py -v
+      - name: Validate shell syntax
+        run: bash -n ns3/install_ns3.sh && bash -n ns3/build_ce4.sh && bash -n ns3/run_ce4.sh

@@ -1,0 +1,546 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="600.3pt" height="818.28pt" viewBox="0 0 600.3 818.28" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-07T22:34:17.227611</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.9.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 818.28
+L 600.3 818.28
+L 600.3 0
+L 0 0
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="line2d_1">
+    <path d="M 318.177692 143.113732
+L 264.094615 143.113732
+" clip-path="url(#p9aaa6a88e5)" style="fill: none; stroke: #53677a; stroke-width: 1.35; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 146.914615 181.235876
+L 146.914615 222.67299
+" clip-path="url(#p9aaa6a88e5)" style="fill: none; stroke-dasharray: 4.995,2.16; stroke-dashoffset: 0; stroke: #53677a; stroke-width: 1.35"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 435.357692 181.235876
+L 435.357692 230.960412
+" clip-path="url(#p9aaa6a88e5)" style="fill: none; stroke: #53677a; stroke-width: 1.35; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 435.357692 355.271753
+L 435.357692 309.690928
+" clip-path="url(#p9aaa6a88e5)" style="fill: none; stroke: #53677a; stroke-width: 1.35; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 318.177692 180.407134
+L 287.981308 243.391546
+L 287.981308 336.625052
+L 264.094615 365.631031
+" clip-path="url(#p9aaa6a88e5)" style="fill: none; stroke-dasharray: 4.995,2.16; stroke-dashoffset: 0; stroke: #53677a; stroke-width: 1.35"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 318.177692 576.960309
+L 264.094615 576.960309
+" clip-path="url(#p9aaa6a88e5)" style="fill: none; stroke: #53677a; stroke-width: 1.35; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 324.938077 537.595052
+L 287.981308 492.014227
+L 264.094615 442.289691
+" clip-path="url(#p9aaa6a88e5)" style="fill: none; stroke: #53677a; stroke-width: 1.35; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 324.938077 616.325567
+L 287.981308 645.331546
+L 264.094615 661.906392
+" clip-path="url(#p9aaa6a88e5)" style="fill: none; stroke: #53677a; stroke-width: 1.35; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_9">
+    <path d="M 29.734615 705.415361
+L 13.509692 705.415361
+L 13.509692 399.195093
+L 29.734615 399.195093
+" clip-path="url(#p9aaa6a88e5)" style="fill: none; stroke: #53677a; stroke-width: 1.35; stroke-linecap: square"/>
+   </g>
+   <g id="patch_2">
+    <path d="M 146.914615 183.236411
+Q 146.914615 201.955788 146.914615 219.165819
+" clip-path="url(#p9aaa6a88e5)" style="fill: none; stroke: #53677a; stroke-width: 1.35; stroke-linecap: round"/>
+    <path d="M 149.714615 213.565819
+L 146.914615 219.165819
+L 144.114615 213.565819
+" clip-path="url(#p9aaa6a88e5)" style="fill: none; stroke: #53677a; stroke-width: 1.35; stroke-linecap: round"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 286.707079 338.172368
+Q 276.037099 351.129089 266.326607 362.920689
+" clip-path="url(#p9aaa6a88e5)" style="fill: none; stroke: #53677a; stroke-width: 1.35; stroke-linecap: round"/>
+    <path d="M 272.047941 360.377792
+L 266.326607 362.920689
+L 267.725089 356.817883
+" clip-path="url(#p9aaa6a88e5)" style="fill: none; stroke: #53677a; stroke-width: 1.35; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_10">
+    <path d="M 29.734615 470.466928
+L 552.537692 470.466928
+" clip-path="url(#p9aaa6a88e5)" style="fill: none; stroke: #d8e1ea; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #23374d; font: 700 23px 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: start" x="28.833231" y="27.918557" transform="rotate(-0 28.833231 27.918557)">类图：只完成一个训练方法</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #53677a; font: 13.2px 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: start" x="28.833231" y="50.708969" transform="rotate(-0 28.833231 50.708969)">浅蓝色为教师代码；橙色为学生代码。省略了实现细节与辅助字段。</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #23374d; font: 700 15px 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: start" x="29.734615" y="71.427526" transform="rotate(-0 29.734615 71.427526)">训练阶段</text>
+   </g>
+   <g id="patch_4">
+    <path d="M 32.213423 181.857433
+L 261.615808 181.857433
+Q 264.770654 181.857433 264.770654 178.956835
+L 264.770654 104.784402
+Q 264.770654 101.883804 261.615808 101.883804
+L 32.213423 101.883804
+Q 29.058577 101.883804 29.058577 104.784402
+L 29.058577 178.956835
+Q 29.058577 181.857433 32.213423 181.857433
+z
+" clip-path="url(#p9aaa6a88e5)" style="fill: #eaf1f8; stroke: #69829b; stroke-width: 1.25; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 320.6565 181.857433
+L 550.058885 181.857433
+Q 553.213731 181.857433 553.213731 178.956835
+L 553.213731 104.784402
+Q 553.213731 101.883804 550.058885 101.883804
+L 320.6565 101.883804
+Q 317.501654 101.883804 317.501654 104.784402
+L 317.501654 178.956835
+Q 317.501654 181.857433 320.6565 181.857433
+z
+" clip-path="url(#p9aaa6a88e5)" style="fill: #eaf1f8; stroke: #69829b; stroke-width: 1.25; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 32.213423 310.312485
+L 261.615808 310.312485
+Q 264.770654 310.312485 264.770654 307.411887
+L 264.770654 224.952031
+Q 264.770654 222.051433 261.615808 222.051433
+L 32.213423 222.051433
+Q 29.058577 222.051433 29.058577 224.952031
+L 29.058577 307.411887
+Q 29.058577 310.312485 32.213423 310.312485
+z
+" clip-path="url(#p9aaa6a88e5)" style="fill: #eaf1f8; stroke: #69829b; stroke-width: 1.25; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 320.6565 310.312485
+L 550.058885 310.312485
+Q 553.213731 310.312485 553.213731 307.411887
+L 553.213731 233.239454
+Q 553.213731 230.338856 550.058885 230.338856
+L 320.6565 230.338856
+Q 317.501654 230.338856 317.501654 233.239454
+L 317.501654 307.411887
+Q 317.501654 310.312485 320.6565 310.312485
+z
+" clip-path="url(#p9aaa6a88e5)" style="fill: #eaf1f8; stroke: #69829b; stroke-width: 1.25; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 32.213423 442.911247
+L 261.615808 442.911247
+Q 264.770654 442.911247 264.770654 440.010649
+L 264.770654 357.550794
+Q 264.770654 354.650196 261.615808 354.650196
+L 32.213423 354.650196
+Q 29.058577 354.650196 29.058577 357.550794
+L 29.058577 440.010649
+Q 29.058577 442.911247 32.213423 442.911247
+z
+" clip-path="url(#p9aaa6a88e5)" style="fill: #eaf1f8; stroke: #69829b; stroke-width: 1.25; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 320.6565 442.911247
+L 550.058885 442.911247
+Q 553.213731 442.911247 553.213731 440.010649
+L 553.213731 357.550794
+Q 553.213731 354.650196 550.058885 354.650196
+L 320.6565 354.650196
+Q 317.501654 354.650196 317.501654 357.550794
+L 317.501654 440.010649
+Q 317.501654 442.911247 320.6565 442.911247
+z
+" clip-path="url(#p9aaa6a88e5)" style="fill: #fff0d8; stroke: #b66b0c; stroke-width: 2.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_4">
+    <text style="fill: #23374d; font: 700 15px 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: start" x="29.734615" y="492.014227" transform="rotate(-0 29.734615 492.014227)">仿真阶段：载入上一步训练的模型</text>
+   </g>
+   <g id="patch_10">
+    <path d="M 32.213423 616.947124
+L 261.615808 616.947124
+Q 264.770654 616.947124 264.770654 614.046526
+L 264.770654 539.874093
+Q 264.770654 536.973495 261.615808 536.973495
+L 32.213423 536.973495
+Q 29.058577 536.973495 29.058577 539.874093
+L 29.058577 614.046526
+Q 29.058577 616.947124 32.213423 616.947124
+z
+" clip-path="url(#p9aaa6a88e5)" style="fill: #eaf1f8; stroke: #69829b; stroke-width: 1.25; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 320.6565 616.947124
+L 550.058885 616.947124
+Q 553.213731 616.947124 553.213731 614.046526
+L 553.213731 539.874093
+Q 553.213731 536.973495 550.058885 536.973495
+L 320.6565 536.973495
+Q 317.501654 536.973495 317.501654 539.874093
+L 317.501654 614.046526
+Q 317.501654 616.947124 320.6565 616.947124
+z
+" clip-path="url(#p9aaa6a88e5)" style="fill: #eaf1f8; stroke: #69829b; stroke-width: 1.25; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 32.213423 749.545887
+L 261.615808 749.545887
+Q 264.770654 749.545887 264.770654 746.645289
+L 264.770654 664.185433
+Q 264.770654 661.284835 261.615808 661.284835
+L 32.213423 661.284835
+Q 29.058577 661.284835 29.058577 664.185433
+L 29.058577 746.645289
+Q 29.058577 749.545887 32.213423 749.545887
+z
+" clip-path="url(#p9aaa6a88e5)" style="fill: #eaf1f8; stroke: #69829b; stroke-width: 1.25; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_5">
+    <g id="patch_13">
+     <path d="M 20.509114 550.030639
+L 20.509114 479.578639
+L 6.51027 479.578639
+L 6.51027 550.030639
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="fill: #53677a; font: 11.4px 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif" transform="translate(16.649145 549.004639) rotate(-90)">调用模型预测</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #53677a; font: 12.5px 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: start" x="318.177692" y="690.912371" transform="rotate(-0 318.177692 690.912371)">实线空心三角：继承 / 实现接口</text>
+   </g>
+   <g id="text_7">
+    <text style="fill: #53677a; font: 12.5px 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: start" x="318.177692" y="713.288412" transform="rotate(-0 318.177692 713.288412)">空心菱形：持有并使用另一个对象</text>
+   </g>
+   <g id="text_8">
+    <text style="fill: #53677a; font: 12.5px 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: start" x="318.177692" y="735.664454" transform="rotate(-0 318.177692 735.664454)">虚线箭头：创建或返回对象</text>
+   </g>
+   <g id="text_9">
+    <text style="fill: #b66b0c; font: 700 14px 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: start" x="29.734615" y="784.145876" transform="rotate(-0 29.734615 784.145876)">学生不需要修改数据、模型持久化、仿真器、控制器或性能统计。</text>
+   </g>
+   <g id="text_10">
+    <text style="fill: #69829b; font: 12.5px 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="146.914615" y="117.550135" transform="rotate(-0 146.914615 117.550135)">教师提供</text>
+   </g>
+   <g id="text_11">
+    <text style="fill: #23374d; font: 700 15px 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="146.914615" y="134.813457" transform="rotate(-0 146.914615 134.813457)">FaultDataset</text>
+   </g>
+   <g id="line2d_11">
+    <path d="M 29.734615 142.28499
+L 264.094615 142.28499
+" clip-path="url(#p9aaa6a88e5)" style="fill: none; stroke: #69829b; stroke-linecap: square"/>
+   </g>
+   <g id="text_12">
+    <text style="fill: #23374d; font: 13.3px 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: start" x="39.199154" y="157.135706" transform="rotate(-0 39.199154 157.135706)">+ load() → DataSplit</text>
+   </g>
+   <g id="text_13">
+    <text style="fill: #69829b; font: 12.5px 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="435.357692" y="117.550135" transform="rotate(-0 435.357692 117.550135)">教师提供</text>
+   </g>
+   <g id="text_14">
+    <text style="fill: #23374d; font: 700 15px 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="435.357692" y="134.872051" transform="rotate(-0 435.357692 134.872051)">TrainingWorkflow</text>
+   </g>
+   <g id="line2d_12">
+    <path d="M 318.177692 142.28499
+L 552.537692 142.28499
+" clip-path="url(#p9aaa6a88e5)" style="fill: none; stroke: #69829b; stroke-linecap: square"/>
+   </g>
+   <g id="text_15">
+    <text style="fill: #23374d; font: 13.3px 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: start" x="327.642231" y="157.091026" transform="rotate(-0 327.642231 157.091026)">+ run(output_dir)</text>
+   </g>
+   <g id="text_16">
+    <text style="fill: #69829b; font: 12.5px 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="146.914615" y="237.717764" transform="rotate(-0 146.914615 237.717764)">教师提供</text>
+   </g>
+   <g id="text_17">
+    <text style="fill: #23374d; font: 700 15px 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="146.914615" y="254.981086" transform="rotate(-0 146.914615 254.981086)">DataSplit</text>
+   </g>
+   <g id="line2d_13">
+    <path d="M 29.734615 262.452619
+L 264.094615 262.452619
+" clip-path="url(#p9aaa6a88e5)" style="fill: none; stroke: #69829b; stroke-linecap: square"/>
+   </g>
+   <g id="text_18">
+    <text style="fill: #23374d; font: 13.3px 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: start" x="39.199154" y="277.213975" transform="rotate(-0 39.199154 277.213975)">X_train, y_train</text>
+   </g>
+   <g id="text_19">
+    <text style="fill: #23374d; font: 13.3px 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: start" x="39.199154" y="291.302594" transform="rotate(-0 39.199154 291.302594)">X_test, y_test</text>
+   </g>
+   <g id="text_20">
+    <text style="fill: #69829b; font: 12.5px 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="435.357692" y="246.005187" transform="rotate(-0 435.357692 246.005187)">教师提供 / 抽象接口</text>
+   </g>
+   <g id="text_21">
+    <text style="fill: #23374d; font: 700 15px 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="435.357692" y="263.232181" transform="rotate(-0 435.357692 263.232181)">TrainingAlgorithm</text>
+   </g>
+   <g id="line2d_14">
+    <path d="M 318.177692 270.740041
+L 552.537692 270.740041
+" clip-path="url(#p9aaa6a88e5)" style="fill: none; stroke: #69829b; stroke-linecap: square"/>
+   </g>
+   <g id="text_22">
+    <text style="fill: #23374d; font: 13.3px 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: start" x="327.642231" y="285.624007" transform="rotate(-0 327.642231 285.624007)">+ fit(X_train, y_train)</text>
+   </g>
+   <g id="text_23">
+    <text style="fill: #69829b; font: 12.5px 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="146.914615" y="370.316527" transform="rotate(-0 146.914615 370.316527)">教师提供</text>
+   </g>
+   <g id="text_24">
+    <text style="fill: #23374d; font: 700 15px 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="146.914615" y="387.543521" transform="rotate(-0 146.914615 387.543521)">DiagnosisModel</text>
+   </g>
+   <g id="line2d_15">
+    <path d="M 29.734615 395.051381
+L 264.094615 395.051381
+" clip-path="url(#p9aaa6a88e5)" style="fill: none; stroke: #69829b; stroke-linecap: square"/>
+   </g>
+   <g id="text_25">
+    <text style="fill: #23374d; font: 13.3px 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: start" x="39.199154" y="409.980027" transform="rotate(-0 39.199154 409.980027)">+ predict(features)</text>
+   </g>
+   <g id="text_26">
+    <text style="fill: #23374d; font: 13.3px 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: start" x="39.199154" y="423.990716" transform="rotate(-0 39.199154 423.990716)">+ save(path), load(path)</text>
+   </g>
+   <g id="text_27">
+    <text style="fill: #b66b0c; font: 12.5px 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="435.357692" y="370.316527" transform="rotate(-0 435.357692 370.316527)">学生完成</text>
+   </g>
+   <g id="text_28">
+    <text style="fill: #23374d; font: 700 13.6px 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="435.357692" y="387.194302" transform="rotate(-0 435.357692 387.194302)">StudentDecisionTreeTrainer</text>
+   </g>
+   <g id="line2d_16">
+    <path d="M 318.177692 395.051381
+L 552.537692 395.051381
+" clip-path="url(#p9aaa6a88e5)" style="fill: none; stroke: #b66b0c; stroke-linecap: square"/>
+   </g>
+   <g id="text_29">
+    <text style="fill: #23374d; font: 700 13.3px 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: start" x="327.642231" y="409.89898" transform="rotate(-0 327.642231 409.89898)">+ fit(X_train, y_train)</text>
+   </g>
+   <g id="text_30">
+    <text style="fill: #23374d; font: 700 13.3px 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: start" x="327.642231" y="423.990716" transform="rotate(-0 327.642231 423.990716)">返回已拟合的决策树</text>
+   </g>
+   <g id="text_31">
+    <text style="fill: #69829b; font: 12.5px 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="146.914615" y="552.639826" transform="rotate(-0 146.914615 552.639826)">教师提供</text>
+   </g>
+   <g id="text_32">
+    <text style="fill: #23374d; font: 700 15px 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="146.914615" y="569.903148" transform="rotate(-0 146.914615 569.903148)">Ns3Simulator</text>
+   </g>
+   <g id="line2d_17">
+    <path d="M 29.734615 577.37468
+L 264.094615 577.37468
+" clip-path="url(#p9aaa6a88e5)" style="fill: none; stroke: #69829b; stroke-linecap: square"/>
+   </g>
+   <g id="text_33">
+    <text style="fill: #23374d; font: 13.3px 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: start" x="39.199154" y="592.225396" transform="rotate(-0 39.199154 592.225396)">+ run(parameters)</text>
+   </g>
+   <g id="text_34">
+    <text style="fill: #69829b; font: 12.5px 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="435.357692" y="552.639826" transform="rotate(-0 435.357692 552.639826)">教师提供</text>
+   </g>
+   <g id="text_35">
+    <text style="fill: #23374d; font: 700 15px 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="435.357692" y="569.903148" transform="rotate(-0 435.357692 569.903148)">SimulationExperiment</text>
+   </g>
+   <g id="line2d_18">
+    <path d="M 318.177692 577.37468
+L 552.537692 577.37468
+" clip-path="url(#p9aaa6a88e5)" style="fill: none; stroke: #69829b; stroke-linecap: square"/>
+   </g>
+   <g id="text_36">
+    <text style="fill: #23374d; font: 13.3px 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: start" x="327.642231" y="592.180717" transform="rotate(-0 327.642231 592.180717)">+ run(output_dir, seeds)</text>
+   </g>
+   <g id="text_37">
+    <text style="fill: #69829b; font: 12.5px 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="146.914615" y="676.951166" transform="rotate(-0 146.914615 676.951166)">教师提供</text>
+   </g>
+   <g id="text_38">
+    <text style="fill: #23374d; font: 700 15px 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="146.914615" y="694.17816" transform="rotate(-0 146.914615 694.17816)">DiagnosisController</text>
+   </g>
+   <g id="line2d_19">
+    <path d="M 29.734615 701.686021
+L 264.094615 701.686021
+" clip-path="url(#p9aaa6a88e5)" style="fill: none; stroke: #69829b; stroke-linecap: square"/>
+   </g>
+   <g id="text_39">
+    <text style="fill: #23374d; font: 13.3px 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: start" x="39.199154" y="716.498291" transform="rotate(-0 39.199154 716.498291)">+ detect(telemetry)</text>
+   </g>
+   <g id="text_40">
+    <text style="fill: #23374d; font: 13.3px 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: start" x="39.199154" y="730.625355" transform="rotate(-0 39.199154 730.625355)">连续确认后触发教师策略</text>
+   </g>
+   <g id="patch_14">
+    <path d="M 318.177692 143.113732
+L 311.417308 147.671814
+L 304.656923 143.113732
+L 311.417308 138.555649
+z
+" clip-path="url(#p9aaa6a88e5)" style="fill: #ffffff; stroke: #53677a; stroke-width: 1.25; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 435.357692 181.235876
+L 440.315308 187.451443
+L 435.357692 193.66701
+L 430.400077 187.451443
+z
+" clip-path="url(#p9aaa6a88e5)" style="fill: #ffffff; stroke: #53677a; stroke-width: 1.25; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 435.357692 309.690928
+L 428.146615 321.707691
+L 442.568769 321.707691
+z
+" clip-path="url(#p9aaa6a88e5)" style="fill: #ffffff; stroke: #53677a; stroke-width: 1.35; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 318.177692 576.960309
+L 311.417308 581.518392
+L 304.656923 576.960309
+L 311.417308 572.402227
+z
+" clip-path="url(#p9aaa6a88e5)" style="fill: #ffffff; stroke: #53677a; stroke-width: 1.25; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 324.938077 537.595052
+L 316.922883 535.335953
+L 316.857185 527.628441
+L 324.872379 529.88754
+z
+" clip-path="url(#p9aaa6a88e5)" style="fill: #ffffff; stroke: #53677a; stroke-width: 1.25; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 324.938077 616.325567
+L 323.015162 623.827817
+L 314.65466 624.396635
+L 316.577575 616.894385
+z
+" clip-path="url(#p9aaa6a88e5)" style="fill: #ffffff; stroke: #53677a; stroke-width: 1.25; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 29.734615 705.415361
+L 22.974231 709.973443
+L 16.213846 705.415361
+L 22.974231 700.857278
+z
+" clip-path="url(#p9aaa6a88e5)" style="fill: #ffffff; stroke: #53677a; stroke-width: 1.25; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_41">
+    <g id="patch_21">
+     <path d="M 254.749154 132.71339
+L 327.523154 132.71339
+L 327.523154 117.878156
+L 254.749154 117.878156
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="fill: #53677a; font: 11.7px 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="291.136154" y="128.517844" transform="rotate(-0 291.136154 128.517844)">持有数据对象</text>
+   </g>
+   <g id="text_42">
+    <g id="patch_22">
+     <path d="M 158.715692 208.543308
+L 184.689692 208.543308
+L 184.689692 193.708074
+L 158.715692 193.708074
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="fill: #53677a; font: 11.7px 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="171.702692" y="204.347761" transform="rotate(-0 171.702692 204.347761)">返回</text>
+   </g>
+   <g id="text_43">
+    <g id="patch_23">
+     <path d="M 443.129538 211.443906
+L 504.203538 211.443906
+L 504.203538 196.608671
+L 443.129538 196.608671
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="fill: #53677a; font: 11.7px 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="473.666538" y="207.248359" transform="rotate(-0 473.666538 207.248359)">接收训练器</text>
+   </g>
+   <g id="text_44">
+    <g id="patch_24">
+     <path d="M 447.627462 341.142071
+L 497.001462 341.142071
+L 497.001462 326.306836
+L 447.627462 326.306836
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="fill: #53677a; font: 11.7px 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="472.314462" y="336.946524" transform="rotate(-0 472.314462 336.946524)">实现接口</text>
+   </g>
+   <g id="text_45">
+    <g id="patch_25">
+     <path d="M 257.444308 317.108545
+L 318.518308 317.108545
+L 318.518308 302.273311
+L 257.444308 302.273311
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="fill: #53677a; font: 11.7px 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="287.981308" y="312.912998" transform="rotate(-0 287.981308 312.912998)">创建并保存</text>
+   </g>
+   <g id="text_46">
+    <g id="patch_26">
+     <path d="M 266.449154 565.731225
+L 315.823154 565.731225
+L 315.823154 550.895991
+L 266.449154 550.895991
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="fill: #53677a; font: 11.7px 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="291.136154" y="561.535679" transform="rotate(-0 291.136154 561.535679)">运行网络</text>
+   </g>
+   <g id="text_47">
+    <g id="patch_27">
+     <path d="M 263.294308 483.685741
+L 312.668308 483.685741
+L 312.668308 468.850507
+L 263.294308 468.850507
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="fill: #53677a; font: 11.7px 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="287.981308" y="479.490194" transform="rotate(-0 287.981308 479.490194)">持有模型</text>
+   </g>
+   <g id="text_48">
+    <g id="patch_28">
+     <path d="M 268.702615 651.920421
+L 318.076615 651.920421
+L 318.076615 637.085187
+L 268.702615 637.085187
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="fill: #53677a; font: 11.7px 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="293.389615" y="647.724874" transform="rotate(-0 293.389615 647.724874)">委托检测</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p9aaa6a88e5">
+   <rect x="7.2" y="7.2" width="585.9" height="803.88"/>
+  </clipPath>
+ </defs>
+</svg>

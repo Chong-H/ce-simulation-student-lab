@@ -1,0 +1,60 @@
+classDiagram
+direction LR
+
+class TrainingAlgorithm {
+    <<abstract>>
+    +fit(X_train, y_train) DecisionTreeClassifier
+}
+class StudentDecisionTreeTrainer {
+    <<student>>
+    +fit(X_train, y_train) DecisionTreeClassifier
+}
+class FaultDataset {
+    <<provided>>
+    +load() DataSplit
+}
+class DataSplit {
+    <<data>>
+    +X_train
+    +y_train
+    +X_test
+    +y_test
+}
+class TrainingWorkflow {
+    <<provided>>
+    +run(output_dir) dict
+}
+class DiagnosisModel {
+    <<provided>>
+    +predict(features) labels
+    +save(path)
+    +load(path) DiagnosisModel
+}
+class Ns3Simulator {
+    <<provided>>
+    +run(parameters) tuple
+}
+class DiagnosisController {
+    <<provided>>
+    +detect(telemetry) Detection
+}
+class SimulationExperiment {
+    <<provided>>
+    +run(output_dir, seeds) dict
+}
+
+TrainingAlgorithm <|-- StudentDecisionTreeTrainer : 实现训练接口
+TrainingWorkflow o-- TrainingAlgorithm : 接收训练器
+TrainingWorkflow o-- FaultDataset : 读取数据
+FaultDataset ..> DataSplit : 返回
+TrainingWorkflow ..> DiagnosisModel : 创建并保存
+SimulationExperiment o-- Ns3Simulator : 运行网络
+SimulationExperiment o-- DiagnosisModel : 使用本人模型
+SimulationExperiment o-- DiagnosisController : 诊断触发控制
+DiagnosisController o-- DiagnosisModel : 调用预测
+
+style StudentDecisionTreeTrainer fill:#fff2df,stroke:#c77c18,stroke-width:3px
+style TrainingAlgorithm fill:#edf1f7,stroke:#64748b
+
+note for StudentDecisionTreeTrainer "学生唯一必做代码：完成 fit 方法"
+note for TrainingAlgorithm "教师提供的抽象训练接口"

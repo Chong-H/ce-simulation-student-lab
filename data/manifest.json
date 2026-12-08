@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "source": "teacher-provided ns-3.43 controlled fault simulations",
+  "source_sha256": "5dc4c7057c0f39e50ba98dce34c89808fcf9969b8a30adf9980c4b55d5c6f642",
+  "split_source_sha256": "d28462dede1d0c85b4cdc003b6931b7ca22552c815d7723b47e47d06cb6101ff",
+  "feature_names": [
+    "thr_mbps",
+    "rtt_ms",
+    "cwnd_pkts",
+    "cwnd_cuts",
+    "queue_avg_pkts",
+    "queue_drops",
+    "link_util_pct",
+    "drop_no_route",
+    "drop_ttl",
+    "drop_if_down",
+    "rx_err_core",
+    "rx_err_access",
+    "if_oper_up"
+  ],
+  "label_names": [
+    "Congestion",
+    "Link_Down",
+    "Normal",
+    "Port_Blocked",
+    "Routing_Error",
+    "VLAN_Conflict"
+  ],
+  "metadata_columns": [
+    "run_id",
+    "t"
+  ],
+  "target_column": "label",
+  "split_rule": "fixed teacher split by entire run_id, stratified by injected fault",
+  "anonymous_run_ids": true,
+  "files": {
+    "train": {
+      "file": "train.csv",
+      "rows": 2520,
+      "runs": 168,
+      "sha256": "71581c6bfc42bcd86419e7e034f6fd73399baf59305e894bae7ddc7b8e66cb5d",
+      "class_rows": {
+        "Congestion": 308,
+        "Link_Down": 308,
+        "Normal": 980,
+        "Port_Blocked": 308,
+        "Routing_Error": 308,
+        "VLAN_Conflict": 308
+      }
+    },
+    "test": {
+      "file": "test.csv",
+      "rows": 1080,
+      "runs": 72,
+      "sha256": "56267088de9e5f52f0b349ef6c1d9016c8145a1ea444b8c6476a69c4a24f1ff8",
+      "class_rows": {
+        "Congestion": 132,
+        "Link_Down": 132,
+        "Normal": 420,
+        "Port_Blocked": 132,
+        "Routing_Error": 132,
+        "VLAN_Conflict": 132
+      }
+    }
+  },
+  "limitations": [
+    "VLAN conflict is access-drop equivalence, not IEEE 802.1Q",
+    "Fault-location counters are available inside this teaching simulation",
+    "No-fault reference traffic may still queue or retransmit"
+  ],
+  "release_line_endings": "UTF-8 text with LF; original simulation source digest retained"
+}
